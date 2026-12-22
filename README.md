@@ -5,4 +5,4 @@
 [Ver. 3.5](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr35.html)<br>
 [Ver. 3.6](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr36.html)<br>
 [Ver. 3.7](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr37.html)<br>
-[Ver. 3.8](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr37.html)
+[Ver. 3.8](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr38.html)
