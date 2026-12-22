@@ -1,7 +1,6 @@
 <!doctype html>
 <html>
 <head>
-    <base href="https://act.hoyoverse.com/sr/event/e20250620version-1rnehr/">
     <meta charset="utf-8">
     <meta charset="UTF-8">
     <meta content="no-cache" http-equiv="pragma">
@@ -134,30 +133,8 @@
             r.forEach(e.bind(null, 0)), r.push = e.bind(null, r.push.bind(r))
         }()
     }();</script>
-    <script>
-        (function () {
-            var q = self[Object.keys(self).filter(function (k) {
-                return k.indexOf("webpackChunk") === 0;
-            }).pop()];
-            var push = q.push;
-            q.push = function (chunk) {
-                var mods = chunk[1];
-                Object.keys(mods).forEach(function (id) {
-                    var factory = mods[id];
-                    if (factory.toString().indexOf("IS_SEA:function") === -1) return;
-                    mods[id] = function (module, exports, require) {
-                        var req = Object.assign(function (i) { return require(i); }, require);
-                        req.d = function (target, defs) {
-                            if (defs.IS_SEA) defs.IS_SEA = function () { return true; };
-                            require.d(target, defs);
-                        };
-                        return factory.call(this, module, exports, req);
-                    };
-                });
-                return push.apply(this, arguments);
-            };
-        })();
-    </script>
+    <script src="./force-sea.js"></script>
+    <base href="https://act.hoyoverse.com/sr/event/e20250620version-1rnehr/">
     <script defer="defer" src="vendors_968b14d8de3890bd3553.js"></script>
     <script defer="defer" src="styles_e772089cee9f19b3eb6e.js"></script>
     <script defer="defer" src="index_b7bd989b7857cad1d927.js"></script>
