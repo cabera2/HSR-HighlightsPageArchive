@@ -1,2 +1,7 @@
 # HSR-HighlightsPageArchive
 붕괴: 스타레일 버전 프리뷰 페이지 아카이브
+[Ver. 3.4](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr34.html)
+[Ver. 3.5](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr35.html)
+[Ver. 3.6](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr36.html)
+[Ver. 3.7](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr37.html)
+[Ver. 3.8](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr37.html)
