@@ -1,5 +1,13 @@
 # HSR-HighlightsPageArchive
-붕괴: 스타레일 버전 프리뷰 페이지 아카이브<br><br>
+<h3>붕괴: 스타레일 버전 프리뷰 페이지 아카이브</h3>
+html만 복구했을 뿐, 리소스는 전부 호요버스 서버에서 받아오므로,<br>
+만약 호요버스 측에서 리소스까지 서버에서 내릴 경우 작동하지 않게 됩니다.<br><br>
+~~[Ver. 1.1](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr11.html)~~ /
+[Ver. 1.2](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr12.html) /
+[Ver. 1.3](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr13.html) /
+[Ver. 1.4](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr14.html) /
+[Ver. 1.5](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr15.html) /
+[Ver. 1.6](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr16.html)<br><br>
 [Ver. 2.0](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr20.html) /
 [Ver. 2.1](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr21.html) /
 [Ver. 2.2](https://cabera2.github.io/HSR-HighlightsPageArchive/pages/hsr22.html) /
